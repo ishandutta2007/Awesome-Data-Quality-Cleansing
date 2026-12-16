@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Informatica Cloud Data Quality (IDMC)](https://informatica.com)**  
-
-  AI-powered enterprise data quality and cleansing suite providing automated profiling, standardization rules, address verification, and duplicate record consolidation across hybrid clouds.
-
-
-
-- **[Talend Data Quality (by Qlik)](https://talend.com)**  
-
-  Comprehensive data integrity and cleansing platform combining visual data preparation, Trust Score health metrics, semantic pattern matching, and real-time API validation.
-
-
-
-- **[Ataccama ONE](https://ataccama.com)**  
-
-  AI-driven data quality, master data management (MDM), and governance fabric automating anomaly detection, rule generation, and self-healing data pipelines.
-
-
-
-- **[Oracle Enterprise Data Quality (EDQ)](https://oracle.com)**  
-
-  Enterprise data profiling, parsing, standardization, and match-and-merge cleansing platform built for customer/supplier mastering and regulatory compliance.
-
-
-
-- **[Monte Carlo](https://montecarlodata.com)**  
-
-  End-to-end Data + AI Observability platform detecting freshness, volume, schema, and distribution anomalies automatically across cloud warehouses and lakes.
-
-
-
-- **[Soda Cloud](https://soda.io)**  
-
-  Collaborative data quality platform pairing human-readable SodaCL validation rules with machine-learning anomaly detection and self-service incident workflows.
-
-
-
-- **[Great Expectations Cloud (GX Cloud)](https://greatexpectations.io)**  
-
-  Managed collaborative data quality platform built atop open-source Great Expectations for authoring, scheduling, and sharing automated data validation suites.
-
-
-
-- **[Alteryx Designer Cloud (formerly Trifacta)](https://alteryx.com)**  
-
-  Intelligent visual data wrangling and preparation cloud helping analysts clean, structure, and enrich messy datasets with AI-suggested transformations.
-
-
-
-- **[Validity DemandTools](https://validity.com)**  
-
-  CRM data quality and cleansing suite engineered for Salesforce and Microsoft Dynamics teams to deduplicate, standardize, mass-update, and verify customer records.
-
-
-
-- **[Elementary Cloud](https://elementary-data.com)**  
-
-  dbt-native data observability and quality platform uniting automated volume/freshness/distribution anomaly tests with column-level lineage and Slack alerts.
+| Platform | Description | Starting Price | Free Tier / Free Trial Limits |
+| --- | --- | --- | --- |
+| **[Informatica Cloud Data Quality (IDMC)](https://informatica.com)** | AI-powered enterprise data quality and cleansing suite providing automated profiling, standardization rules, address verification, and duplicate record consolidation across hybrid clouds. | ~$100,000+/year (IPU consumption-based enterprise bundles) | 30-day free trial (sandbox meter/capacity caps; non-production PoC use only) |
+| **[Talend Data Quality (by Qlik)](https://talend.com)** | Comprehensive data integrity and cleansing platform combining visual data preparation, Trust Score health metrics, semantic pattern matching, and real-time API validation. | ~$10,000–$12,000+/year (Qlik Talend Cloud Premium tier required for Data Quality) | 14-day free trial (no credit card; sandbox volume limits; data retained 30 days post-trial) |
+| **[Ataccama ONE](https://ataccama.com)** | AI-driven data quality, master data management (MDM), and governance fabric automating anomaly detection, rule generation, and self-healing data pipelines. | ~$90,000–$130,000+/year (Essential/Professional/Enterprise tiers) | No self-serve free trial; guided PoC/demo scoped to internal data |
+| **[Oracle Enterprise Data Quality (EDQ)](https://oracle.com)** | Enterprise data profiling, parsing, standardization, and match-and-merge cleansing platform built for customer/supplier mastering and regulatory compliance. | ~$50,000–$100,000/processor (or ~$900–$1,000+/Named User Plus) | No free tier or self-serve trial; sales-led PoC/evaluation license only |
+| **[Monte Carlo](https://montecarlodata.com)** | End-to-end Data + AI Observability platform detecting freshness, volume, schema, and distribution anomalies automatically across cloud warehouses and lakes. | ~$50,000+/year (Monte Carlo Credits consumption model) | No free tier or self-serve trial; 2–4 week guided PoC on limited tables |
+| **[Soda Cloud](https://soda.io)** | Collaborative data quality platform pairing human-readable SodaCL validation rules with machine-learning anomaly detection and self-service incident workflows. | $750/month (Team plan, ~20 production datasets, unlimited users) | Free Forever ($0/month): up to 3 production datasets/month, unlimited users; 14-day Team trial |
+| **[Great Expectations Cloud (GX Cloud)](https://greatexpectations.io)** | Managed collaborative data quality platform built atop open-source Great Expectations for authoring, scheduling, and sharing automated data validation suites. | Sunset/Shut down (previously custom Team/Enterprise pricing) | Managed SaaS shut down (previously 5 Data Assets, 3 users); OSS GX Core is free forever |
+| **[Alteryx Designer Cloud (formerly Trifacta)](https://alteryx.com)** | Intelligent visual data wrangling and preparation cloud helping analysts clean, structure, and enrich messy datasets with AI-suggested transformations. | $250/user/month ($3,000/user/year, Starter edition, 0 automation runs) | 30-day free trial (no credit card; up to 10 invited users; Enterprise features, no prod scheduling) |
+| **[Validity DemandTools](https://validity.com)** | CRM data quality and cleansing suite engineered for Salesforce and Microsoft Dynamics teams to deduplicate, standardize, mass-update, and verify customer records. | ~$2.67–$11/month (Elements/entry packages; full suites custom per CRM seats) | DemandTools Free/Elements tier (basic import/export/delete only); trials allow Sandbox execution but block Production commits |
+| **[Elementary Cloud](https://elementary-data.com)** | dbt-native data observability and quality platform uniting automated volume/freshness/distribution anomaly tests with column-level lineage and Slack alerts. | ~$650–$1,600+/month (historical starting tiers; now custom quote by seats & tables) | 30-day free trial (all core features, no seat/table caps); OSS dbt package is free forever |
 
 
 
