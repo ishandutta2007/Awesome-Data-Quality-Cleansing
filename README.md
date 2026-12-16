@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Data-Quality-Cleansing/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-Quality-Cleansing?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Data-Quality-Cleansing/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-Quality-Cleansing?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -66,75 +66,75 @@ The sector is **moderately fragmented with ongoing consolidation**: while legacy
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count.*
+*Sorted descending by GitHub Stars_Count.*
 
-- **[Pydantic](https://github.com/pydantic/pydantic)** [![GitHub Stars](https://img.shields.io/github/stars/pydantic/pydantic?style=social&color=white)](https://github.com/pydantic/pydantic/stargazers)  
+- **[Pydantic](https://github.com/pydantic/pydantic)** [![GitHub_Stars](https://img.shields.io/github/stars/pydantic/pydantic?style=social&color=white)](https://github.com/pydantic/pydantic/stargazers)  
   Fast Rust-backed runtime schema validation, type coercion, and cleansing of incoming JSON/API payloads and Python data structures.
 
-- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Unified open-source metadata, data quality, and observability platform with built-in data profiling, no-code quality tests, and column-level lineage.
 
-- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Industry-standard SQL transformation framework with built-in schema tests (`unique`, `not_null`, `accepted_values`, `relationships`) for warehouse data quality.
 
-- **[ydata-profiling](https://github.com/ydataai/ydata-profiling)** [![GitHub Stars](https://img.shields.io/github/stars/ydataai/ydata-profiling?style=social&color=white)](https://github.com/ydataai/ydata-profiling/stargazers)  
+- **[ydata-profiling](https://github.com/ydataai/ydata-profiling)** [![GitHub_Stars](https://img.shields.io/github/stars/ydataai/ydata-profiling?style=social&color=white)](https://github.com/ydataai/ydata-profiling/stargazers)  
   One-line exploratory data analysis and quality profiling for pandas and Spark DataFrames, detecting missingness, duplicates, skewness, and alerts.
 
-- **[OpenRefine](https://github.com/OpenRefine/OpenRefine)** [![GitHub Stars](https://img.shields.io/github/stars/OpenRefine/OpenRefine?style=social&color=white)](https://github.com/OpenRefine/OpenRefine/stargazers)  
+- **[OpenRefine](https://github.com/OpenRefine/OpenRefine)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenRefine/OpenRefine?style=social&color=white)](https://github.com/OpenRefine/OpenRefine/stargazers)  
   Powerful desktop-and-browser open-source workbench for exploring, cleaning, transforming, and reconciling messy tabular data using GREL expressions and clustering algorithms.
 
-- **[Great Expectations (GX Core)](https://github.com/great-expectations/great_expectations)** [![GitHub Stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
+- **[Great Expectations (GX Core)](https://github.com/great-expectations/great_expectations)** [![GitHub_Stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
   Widely adopted open-source Python framework for defining, validating, and documenting data quality assertions ("Expectations") across pandas, Spark, and SQL warehouses.
 
-- **[libpostal](https://github.com/openvenues/libpostal)** [![GitHub Stars](https://img.shields.io/github/stars/openvenues/libpostal?style=social&color=white)](https://github.com/openvenues/libpostal/stargazers)  
+- **[libpostal](https://github.com/openvenues/libpostal)** [![GitHub_Stars](https://img.shields.io/github/stars/openvenues/libpostal?style=social&color=white)](https://github.com/openvenues/libpostal/stargazers)  
   Fast C library using statistical NLP trained on OpenStreetMap data for parsing and normalizing international street addresses.
 
-- **[Pandera](https://github.com/unionai-oss/pandera)** [![GitHub Stars](https://img.shields.io/github/stars/unionai-oss/pandera?style=social&color=white)](https://github.com/unionai-oss/pandera/stargazers)  
+- **[Pandera](https://github.com/unionai-oss/pandera)** [![GitHub_Stars](https://img.shields.io/github/stars/unionai-oss/pandera?style=social&color=white)](https://github.com/unionai-oss/pandera/stargazers)  
   Expressive, type-safe open-source Python library for runtime schema and statistical validation of pandas, Polars, Dask, and PySpark DataFrames.
 
-- **[dedupe](https://github.com/dedupeio/dedupe)** [![GitHub Stars](https://img.shields.io/github/stars/dedupeio/dedupe?style=social&color=white)](https://github.com/dedupeio/dedupe/stargazers)  
+- **[dedupe](https://github.com/dedupeio/dedupe)** [![GitHub_Stars](https://img.shields.io/github/stars/dedupeio/dedupe?style=social&color=white)](https://github.com/dedupeio/dedupe/stargazers)  
   Open-source Python library using active machine learning to perform fuzzy matching, record deduplication, and entity resolution on structured datasets.
 
-- **[RapidFuzz](https://github.com/rapidfuzz/RapidFuzz)** [![GitHub Stars](https://img.shields.io/github/stars/rapidfuzz/RapidFuzz?style=social&color=white)](https://github.com/rapidfuzz/RapidFuzz/stargazers)  
+- **[RapidFuzz](https://github.com/rapidfuzz/RapidFuzz)** [![GitHub_Stars](https://img.shields.io/github/stars/rapidfuzz/RapidFuzz?style=social&color=white)](https://github.com/rapidfuzz/RapidFuzz/stargazers)  
   Ultra-fast C++/Python Levenshtein, Jaro-Winkler, and token-sort fuzzy string matching library for high-throughput cleansing pipelines.
 
-- **[phonenumbers](https://github.com/daviddrysdale/python-phonenumbers)** [![GitHub Stars](https://img.shields.io/github/stars/daviddrysdale/python-phonenumbers?style=social&color=white)](https://github.com/daviddrysdale/python-phonenumbers/stargazers)  
+- **[phonenumbers](https://github.com/daviddrysdale/python-phonenumbers)** [![GitHub_Stars](https://img.shields.io/github/stars/daviddrysdale/python-phonenumbers?style=social&color=white)](https://github.com/daviddrysdale/python-phonenumbers/stargazers)  
   Python port of Google's `libphonenumber` for parsing, formatting, and validating international phone numbers in customer datasets.
 
-- **[SQLMesh](https://github.com/TobikoData/sqlmesh)** [![GitHub Stars](https://img.shields.io/github/stars/TobikoData/sqlmesh?style=social&color=white)](https://github.com/TobikoData/sqlmesh/stargazers)  
+- **[SQLMesh](https://github.com/TobikoData/sqlmesh)** [![GitHub_Stars](https://img.shields.io/github/stars/TobikoData/sqlmesh?style=social&color=white)](https://github.com/TobikoData/sqlmesh/stargazers)  
   Next-generation SQL data transformation and virtual data environment framework with built-in unit tests, audits, and column-level lineage.
 
-- **[Splink (UK Ministry of Justice)](https://github.com/moj-analytical-services/splink)** [![GitHub Stars](https://img.shields.io/github/stars/moj-analytical-services/splink?style=social&color=white)](https://github.com/moj-analytical-services/splink/stargazers)  
+- **[Splink (UK Ministry of Justice)](https://github.com/moj-analytical-services/splink)** [![GitHub_Stars](https://img.shields.io/github/stars/moj-analytical-services/splink?style=social&color=white)](https://github.com/moj-analytical-services/splink/stargazers)  
   High-speed open-source probabilistic record linkage and entity deduplication library capable of deduplicating millions of records using Fellegi-Sunter models.
 
-- **[Soda Core](https://github.com/sodadata/soda-core)** [![GitHub Stars](https://img.shields.io/github/stars/sodadata/soda-core?style=social&color=white)](https://github.com/sodadata/soda-core/stargazers)  
+- **[Soda Core](https://github.com/sodadata/soda-core)** [![GitHub_Stars](https://img.shields.io/github/stars/sodadata/soda-core?style=social&color=white)](https://github.com/sodadata/soda-core/stargazers)  
   Open-source Python library and CLI using human-readable YAML (`SodaCL`) to run automated data quality checks, schema validations, and freshness rules across SQL engines.
 
-- **[Elementary (dbt Package & CLI)](https://github.com/elementary-data/elementary)** [![GitHub Stars](https://img.shields.io/github/stars/elementary-data/elementary?style=social&color=white)](https://github.com/elementary-data/elementary/stargazers)  
+- **[Elementary (dbt Package & CLI)](https://github.com/elementary-data/elementary)** [![GitHub_Stars](https://img.shields.io/github/stars/elementary-data/elementary?style=social&color=white)](https://github.com/elementary-data/elementary/stargazers)  
   Open-source dbt-native data observability toolkit capturing dbt artifacts, running statistical anomaly tests, and generating interactive HTML and Slack quality reports.
 
-- **[DataPrep](https://github.com/sfu-db/dataprep)** [![GitHub Stars](https://img.shields.io/github/stars/sfu-db/dataprep?style=social&color=white)](https://github.com/sfu-db/dataprep/stargazers)  
+- **[DataPrep](https://github.com/sfu-db/dataprep)** [![GitHub_Stars](https://img.shields.io/github/stars/sfu-db/dataprep?style=social&color=white)](https://github.com/sfu-db/dataprep/stargazers)  
   Open-source Python library accelerating exploratory data profiling, regex cleaning, and standardization (`clean_email`, `clean_country`, `clean_date`) on pandas and Dask DataFrames.
 
-- **[Zingg](https://github.com/zinggAI/zingg)** [![GitHub Stars](https://img.shields.io/github/stars/zinggAI/zingg?style=social&color=white)](https://github.com/zinggAI/zingg/stargazers)  
+- **[Zingg](https://github.com/zinggAI/zingg)** [![GitHub_Stars](https://img.shields.io/github/stars/zinggAI/zingg?style=social&color=white)](https://github.com/zinggAI/zingg/stargazers)  
   Open-source machine-learning entity resolution and master data deduplication engine built on Apache Spark for matching, linking, and cleansing records across silos.
 
-- **[Apache Griffin](https://github.com/apache/griffin)** [![GitHub Stars](https://img.shields.io/github/stars/apache/griffin?style=social&color=white)](https://github.com/apache/griffin/stargazers)  
+- **[Apache Griffin](https://github.com/apache/griffin)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/griffin?style=social&color=white)](https://github.com/apache/griffin/stargazers)  
   Distributed big-data quality measurement solution across Apache Spark and Hadoop batch and streaming datasets.
 
-- **[Data Contracts CLI (`datacontract-cli`)](https://github.com/datacontract/datacontract-cli)** [![GitHub Stars](https://img.shields.io/github/stars/datacontract/datacontract-cli?style=social&color=white)](https://github.com/datacontract/datacontract-cli/stargazers)  
+- **[Data Contracts CLI (`datacontract-cli`)](https://github.com/datacontract/datacontract-cli)** [![GitHub_Stars](https://img.shields.io/github/stars/datacontract/datacontract-cli?style=social&color=white)](https://github.com/datacontract/datacontract-cli/stargazers)  
   Open-source CLI for defining, linting, and enforcing YAML data contracts covering schema types, quality SLAs, and freshness rules in CI/CD pipelines.
 
-- **[Record Linkage Toolkit](https://github.com/J535D165/recordlinkage)** [![GitHub Stars](https://img.shields.io/github/stars/J535D165/recordlinkage?style=social&color=white)](https://github.com/J535D165/recordlinkage/stargazers)  
+- **[Record Linkage Toolkit](https://github.com/J535D165/recordlinkage)** [![GitHub_Stars](https://img.shields.io/github/stars/J535D165/recordlinkage?style=social&color=white)](https://github.com/J535D165/recordlinkage/stargazers)  
   Python toolkit for linking records within or between data sources using indexing, string similarity comparison, and classification algorithms.
 
-- **[PyDeequ (AWS)](https://github.com/awslabs/python-deequ)** [![GitHub Stars](https://img.shields.io/github/stars/awslabs/python-deequ?style=social&color=white)](https://github.com/awslabs/python-deequ/stargazers)  
+- **[PyDeequ (AWS)](https://github.com/awslabs/python-deequ)** [![GitHub_Stars](https://img.shields.io/github/stars/awslabs/python-deequ?style=social&color=white)](https://github.com/awslabs/python-deequ/stargazers)  
   Open-source Python and Apache Spark library created by AWS for running scalable unit tests, constraint verification, and metric profiling on billion-row data lake tables.
 
-- **[DQOps](https://github.com/dqops/dqo)** [![GitHub Stars](https://img.shields.io/github/stars/dqops/dqo?style=social&color=white)](https://github.com/dqops/dqo/stargazers)  
+- **[DQOps](https://github.com/dqops/dqo)** [![GitHub_Stars](https://img.shields.io/github/stars/dqops/dqo?style=social&color=white)](https://github.com/dqops/dqo/stargazers)  
   Open-source data quality platform with 140+ built-in data quality checks, anomaly detection, and YAML-driven rule management for cloud data warehouses.
 
-- **[dbt-expectations](https://github.com/metaplane/dbt-expectations)** [![GitHub Stars](https://img.shields.io/github/stars/metaplane/dbt-expectations?style=social&color=white)](https://github.com/metaplane/dbt-expectations/stargazers)  
+- **[dbt-expectations](https://github.com/metaplane/dbt-expectations)** [![GitHub_Stars](https://img.shields.io/github/stars/metaplane/dbt-expectations?style=social&color=white)](https://github.com/metaplane/dbt-expectations/stargazers)  
   Essential open-source dbt package bringing Great Expectations-style statistical, regex, and multi-column validation tests directly into SQL transformation pipelines.
 
 ---
